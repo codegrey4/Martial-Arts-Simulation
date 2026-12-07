@@ -15,9 +15,9 @@ A Python simulation of a kickboxing class. A Master and a class of students with
 ### Summary graphs (mixed class)
 
 <p>
-  <img width="32%" alt="Accuracy" src="Summary%20graphs/summary_mixed_class_accuracy.png" />
-  <img width="32%" alt="Sparring points" src="Summary%20graphs/summary_mixed_class_sparring.png" />
-  <img width="32%" alt="Promotions" src="Summary%20graphs/summary_mixed_class_promotions.png" />
+  <img width="32%" alt="Accuracy" src="Summary%20Graphs/summary_mixed_class_accuracy.png" />
+  <img width="32%" alt="Sparring points" src="Summary%20Graphs/summary_mixed_class_sparring.png" />
+  <img width="32%" alt="Promotions" src="Summary%20Graphs/summary_mixed_class_promotions.png" />
 </p>
 
 ## Built With
