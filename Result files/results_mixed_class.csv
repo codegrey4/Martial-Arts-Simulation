@@ -1,0 +1,26 @@
+Name,Rank,Accuracy (%),Sparring points (/100),Promoted
+Noah,White,100,N/A,Yes
+Mary,White,75,N/A,Yes
+Sara,White,75,N/A,Yes
+Zoe,White,75,N/A,Yes
+Noel,White,75,N/A,Yes
+Carl,White,25,N/A,No
+Lena,White,25,N/A,No
+Dave,White,100,N/A,Yes
+Ash,White,100,N/A,Yes
+Lara,White,25,N/A,No
+Fana,Yellow,60,N/A,No
+Klaus,Yellow,70,N/A,No
+Owen,Yellow,100,N/A,Yes
+Nick,Yellow,20,N/A,No
+Liam,Yellow,70,N/A,No
+Rick,Yellow,70,N/A,No
+Mark,Yellow,60,N/A,No
+Yuno,Green,60,50,No
+Zara,Green,60,75,No
+Emma,Green,70,75,No
+Fiona,Green,80,75,Yes
+Shin,Blue,80,100,No
+Hina,Blue,80,100,No
+Trey,Black,90,75,No
+Mikey,Black,90,75,No
