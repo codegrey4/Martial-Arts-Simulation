@@ -89,4 +89,4 @@ A Python simulation of a kickboxing class. A Master and a class of students with
 
 5. The animation opens in a full screen window. Press `f` to leave full screen and `q` to close the window.
 
-When the class ends, the results table is printed, and the results CSV and the three graphs are saved in the folder you ran the program from. The `Result files` and `Summary graphs` folders in this repository hold example output from earlier runs.
+When the class ends, the results table is printed, and the results CSV and the three graphs are saved in the folder you ran the program from. The `Result files` and `Summary Graphs` folders in this repository hold example output from earlier runs.
