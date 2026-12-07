@@ -4,13 +4,14 @@ A Python simulation of a kickboxing class. A Master and a class of students with
 
 ## Screenshots
 
-![Class Briefing](screenshots/class-briefing.png)
+Class Briefing
 <img width="959" height="500" alt="image" src="https://github.com/user-attachments/assets/6ef3554f-485b-475e-831e-ebfb64ee1119" />
 
+Sparring
+<img width="959" height="497" alt="image" src="https://github.com/user-attachments/assets/347324d2-9949-45df-b08d-27b2c1780d7c" />
 
-![Sparring](screenshots/sparring.png)
-
-![Summary graph](screenshots/summary.png)
+Summary graphs
+[Average accuracy, mixed class](Summary%20graphs/summary_mixed_class_accuracy.png)
 
 ## Built With
 
