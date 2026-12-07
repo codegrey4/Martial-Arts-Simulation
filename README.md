@@ -6,23 +6,33 @@ A Python simulation of a kickboxing class. A Master and a class of students with
 
 ### Class briefing
 
-<img width="800" alt="Class briefing" src="https://github.com/user-attachments/assets/6ef3554f-485b-475e-831e-ebfb64ee1119" />
+<table>
+  <tr>
+    <td><img width="800" alt="Class briefing" src="https://github.com/user-attachments/assets/6ef3554f-485b-475e-831e-ebfb64ee1119" /></td>
+  </tr>
+</table>
 
---
+---
 
 ### Sparring
 
-<img width="800" alt="Sparring" src="https://github.com/user-attachments/assets/347324d2-9949-45df-b08d-27b2c1780d7c" />
+<table>
+  <tr>
+    <td><img width="800" alt="Sparring" src="https://github.com/user-attachments/assets/347324d2-9949-45df-b08d-27b2c1780d7c" /></td>
+  </tr>
+</table>
 
---
+---
 
 ### Summary graphs (mixed class)
 
-<p>
-  <img width="32%" alt="Accuracy" src="Summary%20Graphs/summary_mixed_class_accuracy.png" />
-  <img width="32%" alt="Sparring points" src="Summary%20Graphs/summary_mixed_class_sparring.png" />
-  <img width="32%" alt="Promotions" src="Summary%20Graphs/summary_mixed_class_promotions.png" />
-</p>
+<table>
+  <tr>
+    <td><img width="100%" alt="Accuracy" src="Summary%20Graphs/summary_mixed_class_accuracy.png" /></td>
+    <td><img width="100%" alt="Sparring points" src="Summary%20Graphs/summary_mixed_class_sparring.png" /></td>
+    <td><img width="100%" alt="Promotions" src="Summary%20Graphs/summary_mixed_class_promotions.png" /></td>
+  </tr>
+</table>
 
 ## Built With
 
