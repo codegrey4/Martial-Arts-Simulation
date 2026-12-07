@@ -4,7 +4,9 @@ A Python simulation of a kickboxing class. A Master and a class of students with
 
 ## Screenshots
 
-![Class running](screenshots/class-running.png)
+![Class Briefing](screenshots/class-briefing.png)
+<img width="959" height="500" alt="image" src="https://github.com/user-attachments/assets/6ef3554f-485b-475e-831e-ebfb64ee1119" />
+
 
 ![Sparring](screenshots/sparring.png)
 
