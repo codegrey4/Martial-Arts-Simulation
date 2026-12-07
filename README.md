@@ -4,18 +4,21 @@ A Python simulation of a kickboxing class. A Master and a class of students with
 
 ## Screenshots
 
-Class Briefing
-<img width="959" height="500" alt="image" src="https://github.com/user-attachments/assets/6ef3554f-485b-475e-831e-ebfb64ee1119" />
+### Class briefing
 
-Sparring
-<img width="959" height="497" alt="image" src="https://github.com/user-attachments/assets/347324d2-9949-45df-b08d-27b2c1780d7c" />
+<img width="800" alt="Class briefing" src="https://github.com/user-attachments/assets/6ef3554f-485b-475e-831e-ebfb64ee1119" />
 
-Summary graphs
+### Sparring
 
-[Mixed class, Accuracy](Summary%20graphs/summary_mixed_class_accuracy.png)
-[Mixed class, Promotions](Summary%20graphs/summary_mixed_class_promotions.png)
-[Mixed class, Sparring](Summary%20graphs/summary_mixed_class_sparring.png)
+<img width="800" alt="Sparring" src="https://github.com/user-attachments/assets/347324d2-9949-45df-b08d-27b2c1780d7c" />
 
+### Summary graphs (mixed class)
+
+<p>
+  <img width="32%" alt="Accuracy" src="Summary%20graphs/summary_mixed_class_accuracy.png" />
+  <img width="32%" alt="Sparring points" src="Summary%20graphs/summary_mixed_class_sparring.png" />
+  <img width="32%" alt="Promotions" src="Summary%20graphs/summary_mixed_class_promotions.png" />
+</p>
 
 ## Built With
 
