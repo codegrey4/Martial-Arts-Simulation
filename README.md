@@ -8,9 +8,13 @@ A Python simulation of a kickboxing class. A Master and a class of students with
 
 <img width="800" alt="Class briefing" src="https://github.com/user-attachments/assets/6ef3554f-485b-475e-831e-ebfb64ee1119" />
 
+--
+
 ### Sparring
 
 <img width="800" alt="Sparring" src="https://github.com/user-attachments/assets/347324d2-9949-45df-b08d-27b2c1780d7c" />
+
+--
 
 ### Summary graphs (mixed class)
 
