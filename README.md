@@ -11,7 +11,11 @@ Sparring
 <img width="959" height="497" alt="image" src="https://github.com/user-attachments/assets/347324d2-9949-45df-b08d-27b2c1780d7c" />
 
 Summary graphs
-[Average accuracy, mixed class](Summary%20graphs/summary_mixed_class_accuracy.png)
+
+[Mixed class, Accuracy](Summary%20graphs/summary_mixed_class_accuracy.png)
+[Mixed class, Promotions](Summary%20graphs/summary_mixed_class_promotions.png)
+[Mixed class, Sparring](Summary%20graphs/summary_mixed_class_sparring.png)
+
 
 ## Built With
 
